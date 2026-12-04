@@ -6,11 +6,17 @@
       "tracks": {
         "27323615": {
           "__fckCensor": {
-            "url": "https://raw.githubusercontent.com/KSCensor-Data/KSCensorData/refs/heads/main/audio/okolo_kluba.mp3",
             "lyrics": "https://raw.githubusercontent.com/KSCensor-Data/KSCensorData/refs/heads/main/lyrics/27323615.lrc"
           }
         }
-      }
+      },
+      "tracksStorages": [
+        {
+          "tracks": {
+            "27323615": "https://raw.githubusercontent.com/KSCensor-Data/KSCensorData/refs/heads/main/audio/okolo_kluba.mp3"
+          }
+        }
+      ]
     }
   ]
 }
