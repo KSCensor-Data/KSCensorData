@@ -1,0 +1,16 @@
+{
+  "sources": [
+    {
+      "albums": {},
+      "artistsInsertions": {},
+      "tracks": {
+        "27323615": {
+          "__fckCensor": {
+            "url": "https://github.com/KSCensor-Data/KSCensorData/blob/main/audio/okolo_kluba.m4a",
+            "lyrics": "https://github.com/KSCensor-Data/KSCensorData/blob/main/lyrics/27323615.lrc"
+          }
+        }
+      }
+    }
+  ]
+}
