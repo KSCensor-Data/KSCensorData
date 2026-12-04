@@ -2,18 +2,42 @@
   "sources": [
     {
       "albums": {},
-      "artistsInsertions": {},
+      "artistsInsertions": {
+        "158454": {
+          "tracks": [
+            {
+              "index": 0,
+              "releaseId": "600000001000999"
+            }
+          ]
+        }
+      },
       "tracks": {
         "27323615": {
           "__fckCensor": {
             "lyrics": "https://raw.githubusercontent.com/KSCensor-Data/KSCensorData/refs/heads/main/lyrics/27323615.lrc"
+          }
+        },
+        "600000001000999": {
+          "title": "Давай, делай шире круг",
+          "durationMs": 255000,
+          "coverUri": "https://raw.githubusercontent.com/KSCensor-Data/KSCensorData/refs/heads/main/covers/600000001000999.jpg",
+          "artists": [
+            {
+              "id": "158454",
+              "name": "Guf, Ноггано, Витя АК, 5 Плюх"
+            }
+          ],
+          "__fckCensor": {
+            "lyrics": "https://raw.githubusercontent.com/KSCensor-Data/KSCensorData/refs/heads/main/lyrics/600000001000999.lrc"
           }
         }
       },
       "tracksStorages": [
         {
           "tracks": {
-            "27323615": "https://raw.githubusercontent.com/KSCensor-Data/KSCensorData/refs/heads/main/audio/okolo_kluba.mp3"
+            "27323615": "https://raw.githubusercontent.com/KSCensor-Data/KSCensorData/refs/heads/main/audio/okolo_kluba.mp3",
+            "600000001000999": "https://raw.githubusercontent.com/KSCensor-Data/KSCensorData/refs/heads/main/audio/shire_krug.m4a"
           }
         }
       ]
