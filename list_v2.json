@@ -54,7 +54,7 @@
       },
       "tracksStorages": [
         {
-          "urlTemplate": "https://github.com/KSCensor-Data/KSCensorData_01/raw/refs/heads/main/tracks/%%",
+          "urlTemplate": "https://raw.githubusercontent.com/KSCensor-Data/KSCensorData_01/refs/heads/main/tracks/%%",
           "trackIds": [
             {
               "durationMs": 195000,
@@ -63,7 +63,7 @@
             {
               "durationMs": 255000,
               "id": 600000001000999
-            }
+            },
             {
               "durationMs": 136000,
               "id": 119696439
